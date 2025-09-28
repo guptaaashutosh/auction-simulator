@@ -1,0 +1,17 @@
+{
+  "auctions": 40,
+  "bid_probability": 0.8,
+  "bidders_per_auction": 100,
+  "elapsed_seconds": 4.9653792,
+  "end": "2025-09-28T10:18:03.9361069Z",
+  "resource_standardization": {
+    "host_ram_gb": 7.784477233886719,
+    "host_vcpu": 8,
+    "ram_scale": 0.9730596542358398,
+    "ref_ram_gb": 8,
+    "ref_vcpu": 4,
+    "vcpu_scale": 2
+  },
+  "start": "2025-09-28T10:17:58.9707277Z",
+  "timeout_seconds": "3s"
+}
